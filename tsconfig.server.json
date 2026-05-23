@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "module": "CommonJS",
+    "moduleResolution": "node",
+    "outDir": "./dist",
+    "rootDir": "./server",
+    "noEmitOnError": false
+  },
+  "include": ["server/**/*", "shared/**/*"],
+  "exclude": ["client", "node_modules", "build", "dist", "**/*.test.ts"]
+}

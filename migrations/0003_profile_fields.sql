@@ -1,0 +1,9 @@
+-- Migration: Add profile fields to users table
+
+ALTER TABLE users
+  ADD COLUMN IF NOT EXISTS profile_image TEXT,
+  ADD COLUMN IF NOT EXISTS phone TEXT,
+  ADD COLUMN IF NOT EXISTS address TEXT,
+  ADD COLUMN IF NOT EXISTS bio TEXT,
+  ADD COLUMN IF NOT EXISTS areas_served TEXT,
+  ADD COLUMN IF NOT EXISTS joined_date TIMESTAMP DEFAULT NOW();
